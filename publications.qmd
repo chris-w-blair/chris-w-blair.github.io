@@ -43,7 +43,7 @@ We estimate the causal effect of a large-scale cash assistance program for refug
 
 </details>
 
-[Publisher](https://doi.org/10.1257/aer.20221434) · [PDF](files/article-refugee-return-and-conflict.pdf) · [Appendix](https://www.aeaweb.org/articles/materials/26675) · [Replication Data](https://doi.org/10.3886/E247275V1)
+[Publisher](https://doi.org/10.1257/aer.20221434) · [PDF](files/article-refugee-return-and-conflict.pdf) · [Appendix](files/appendix-refugee-return-and-conflict.pdf) · [Replication Data](https://doi.org/10.3886/E247275V1)
 
 [★ Runner-Up, 2023 ISA Kenneth Boulding Award for Peace Studies]{.award}
 ::::
