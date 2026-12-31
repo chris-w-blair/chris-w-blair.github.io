@@ -33,17 +33,17 @@ Many of the largest refugee crises occur in the wake of military withdrawals. Ho
 (17.)
 ::::
 :::: {.pub-body}
-**[Refugee Return and Conflict: Evidence from a Natural Experiment](https://www.aeaweb.org/articles?id=10.1257/aer.20221434)**
+**[Refugee Return and Conflict: Evidence from a Natural Experiment](https://doi.org/10.1257/aer.20221434)**
 
-*Forthcoming, American Economic Review* · with David van Dijcke and Austin L. Wright.
+*American Economic Review*, 2027, 117(1): 242–281 · with David van Dijcke and Austin L. Wright.
 
 <details><summary>Abstract</summary>
 
-We estimate the causal effect of a large cash-assistance program for refugee returnees on conflict in Afghanistan. The program led to a significant increase in repatriation. Leveraging historical returnee settlement patterns and previously unreleased combat records, we find that policy-induced refugee return had cross-cutting effects, reducing insurgent violence but increasing social conflict. The program's cash benefits were substantial and may have raised reservation wages in communities where returnees repatriated. Consistent with this hypothesis, returnee encashment had heterogeneous effects on insurgent violence, decreasing the use of labor-intensive combat while reducing the effectiveness of counterinsurgent bomb-neutralization missions. Kinship ties and access to informal dispute-resolution institutions significantly offset the risks of refugee return for communal violence. These results highlight unintended consequences of repatriation aid and clarify the conditions under which refugee return affects conflict.
+We estimate the causal effect of a large-scale cash assistance program for refugee returnees on conflict in Afghanistan. Leveraging historical returnee settlement patterns and novel combat records, we find that policy-induced return had cross-cutting effects, reducing insurgent violence but increasing social conflict. Cash assistance may have raised reservation wages in returnee-receiving communities, reducing labor-intensive combat, increasing lethality of capital-intensive attacks, and reducing counterinsurgent effectiveness. Social capital and local institutions significantly offset risks of communal violence after repatriation. Together, these results highlight unintended consequences of repatriation assistance programs and clarify conditions under which refugee return affects conflict.
 
 </details>
 
-[Publisher](https://www.aeaweb.org/articles?id=10.1257/aer.20221434) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3885937)
+[Publisher](https://doi.org/10.1257/aer.20221434) · [PDF](files/article-refugee-return-and-conflict.pdf) · [Appendix](https://www.aeaweb.org/articles/materials/26675) · [Replication Data](https://doi.org/10.3886/E247275V1)
 
 [★ Runner-Up, 2023 ISA Kenneth Boulding Award for Peace Studies]{.award}
 ::::
